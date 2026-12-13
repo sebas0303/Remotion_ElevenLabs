@@ -1,0 +1,22 @@
+{
+  "name": "renovacion-regularizacion-video",
+  "private": true,
+  "scripts": {
+    "dev": "remotion studio src/index.ts",
+    "render": "remotion render src/index.ts RenovacionRegularizacion out/renovacion-regularizacion.mp4 --browser-executable=\"C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe\"",
+    "voz": "node scripts/generar-voz.mjs --model=eleven_v4",
+    "sfx": "node scripts/generar-sfx.mjs",
+    "voces": "node scripts/generar-voz.mjs --voces"
+  },
+  "dependencies": {
+    "@elevenlabs/elevenlabs-js": "^2.82.0",
+    "@remotion/bundler": "^4.0.549",
+    "@remotion/cli": "^4.0.549",
+    "@remotion/google-fonts": "4.0.549",
+    "@types/react": "^19.3.3",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "remotion": "^4.0.549",
+    "typescript": "^5.8.3"
+  }
+}
