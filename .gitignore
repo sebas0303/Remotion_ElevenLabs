@@ -1,4 +1,9 @@
-node_modules/
+﻿node_modules/
+**/node_modules/
 out/
+**/out/
 .env
-public/voz/.cache.json
+.env.local
+**/.env
+**/.env.local
+**/public/voz/.cache.json
